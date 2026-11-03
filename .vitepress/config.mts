@@ -12,7 +12,7 @@ export default defineConfig({
     ],
     footer: {
       message: 'Released under the Attribution-NonCommercial 4.0 International License.',
-      copyright: 'Copyright © Gemsly. All Rights Reserved.'
+      copyright: 'Copyright © Gemsly. Some Rights Reserved.'
     },
     socialLinks: [
       { icon: 'github', link: 'https://github.com/Gemsly-Hoshino/Gemsly-Publish' }
