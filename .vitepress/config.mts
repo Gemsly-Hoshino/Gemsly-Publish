@@ -15,6 +15,7 @@ export default defineConfig({
       copyright: 'Copyright © Gemsly. Some Rights Reserved.'
     },
     socialLinks: [
+      { icon: 'codeberg', link: 'https://codeberg.org/Gemsly/Gemsly-Publish' },
       { icon: 'github', link: 'https://github.com/Gemsly-Hoshino/Gemsly-Publish' }
     ]
   }

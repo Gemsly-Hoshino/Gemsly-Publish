@@ -8,6 +8,8 @@ title: 开源授权与版权声明
 
 本博客已开放源代码：
 
+[Codeberg](https://codeberg.org/Gemsly/firefly-custom)
+
 [GitHub Repo](https://github.com/Gemsly-Hoshino/firefly-custom)
 
 主题代码遵循 **[MIT License](https://opensource.org/licenses/MIT)** 开源协议。
