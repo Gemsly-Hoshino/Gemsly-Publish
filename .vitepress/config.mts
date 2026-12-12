@@ -7,7 +7,7 @@ export default defineConfig({
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     nav: [
-      { text: 'Terms of Service', link: '/terms-of-services' },
+      { text: 'Terms of Use', link: '/terms-of-use' },
       { text: 'Privacy Policy', link: '/privacy-policy' }
     ],
     footer: {
