@@ -1,7 +1,7 @@
 ---
-title: 服务条款 (Terms of Service)
+title: 使用条款 (Terms of Use)
 ---
-# 服务条款 (Terms of Service)
+# 使用条款 (Terms of Use)
 
 **最近修订日期：2026年9月30日**
 
